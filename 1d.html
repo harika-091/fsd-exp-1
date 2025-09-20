@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Image Gallery with Cartoon</title>
+    <style>
+      body {
+        font-family: Arial, sans-serif;
+        text-align: center;
+        margin-top: 50px;
+      }
+      h1 {
+        color: #2c3e50;
+      }
+      .gallery {
+        display: flex;
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 20px;
+      }
+      .thumbnail {
+        width: 100px;
+        height: 100px;
+        border: 2px solid #ddd;
+        border-radius: 5px;
+        cursor: pointer;
+        transition: transform 0.3s ease-in-out;
+      }
+      .thumbnail:hover {
+        transform: scale(1.1);
+      }
+    </style>
+  </head>
+  <body>
+    <h1>Image Gallery with Cartoon</h1>
+
+    <div class="gallery">
+      <a
+        href="https://myindianthings.com/cdn/shop/products/22_f9b625bc-0957-48fe-a02f-9cc7684b9aa6_800x.jpg?v=1664788593"
+        target="_blank"
+      >
+        <img
+          src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSbAbfMTdnZeexa0Q1bFNAeodbd7y481TDeqF69R_SjMf8iyinCO6wzpOJxS0hbbOZlO3E&usqp=CAU"
+          alt="Image 1"
+          class="thumbnail"
+        />
+      </a>
+
+      <a
+        href="https://i.pinimg.com/736x/62/04/43/6204433abf9e48e96d9d88d1266316e9.jpg"
+        target="_blank"
+      >
+        <img
+          src="https://occ-0-8407-2218.1.nflxso.net/dnm/api/v6/E8vDc_W8CLv7-yMQu8KMEC7Rrr8/AAAABSH5qql5kwsh6o0bUdaFOkGXGGFGumhjRTz-KDzIsUyqXyrMYztqmP9hickj5QJn2Uud61VMQ2Bc8XntPJ5-BHQsoSyJJXNijHcU.jpg?r=ef6"
+          alt="Image 2"
+          class="thumbnail"
+        />
+      </a>
+    </div>
+  </body>
+</html>
